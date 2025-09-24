@@ -1,0 +1,10 @@
+name: r-shiny-dashboard
+title:
+username: husnanalih
+account: husnanalih
+server: shinyapps.io
+hostUrl: https://api.shinyapps.io/v1
+appId: 15430343
+bundleId: 10897155
+url: https://husnanalih.shinyapps.io/r-shiny-dashboard/
+version: 1
